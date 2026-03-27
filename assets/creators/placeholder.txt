@@ -1,0 +1,4 @@
+Place creator/influencer video thumbnail images here.
+Naming convention: creator-01.jpg, creator-02.jpg, ...
+Recommended size: 400x533px (3:4 ratio)
+Then update config/content.js -> creators.items array.

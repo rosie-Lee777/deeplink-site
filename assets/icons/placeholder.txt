@@ -1,0 +1,3 @@
+Place brand logo and misc icons here.
+Example: logo.png (the Deeplink brand logo)
+Then set config/content.js -> nav.logo = "assets/icons/logo.png"

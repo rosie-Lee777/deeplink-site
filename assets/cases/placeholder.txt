@@ -1,0 +1,4 @@
+Place case study images here.
+Naming convention: case-01.jpg, case-02.jpg, ...
+Recommended size: 800x450px (16:9 ratio)
+Then update config/content.js -> cases.items array.

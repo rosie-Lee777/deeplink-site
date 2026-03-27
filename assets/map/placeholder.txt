@@ -1,0 +1,4 @@
+Place custom world map background image here (optional).
+The map section uses CSS styling by default.
+If you add a map image, update css/style.css .map-bg background-image.
+Recommended: SVG or PNG, 1600x800px, dark/transparent style.

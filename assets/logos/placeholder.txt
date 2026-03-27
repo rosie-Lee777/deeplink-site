@@ -1,0 +1,4 @@
+Place client logo images here.
+Naming convention: logo-01.png, logo-02.png, ...
+Recommended size: 280x112px (PNG with transparent background)
+Then update config/content.js -> clientLogos array.
